@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Scrap Pickup</title>
+    <link rel="stylesheet" href="kamal.css">
+
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <h2>Smart Scrap Pickup</h2>
+</header>
+
+<!-- Login Section -->
+<div class="container" id="loginPage">
+    <h1>Login / Signup</h1>
+    <input type="text" placeholder="Enter Mobile Number" id="mobile">
+    <button onclick="login()">GET OTP</button>
+</div>
+
+<!-- Dashboard -->
+<div class="container hidden" id="dashboard">
+    <h1>Dashboard</h1>
+
+    <div class="card green">
+        <h2>🚛 Book Scrap Pickup</h2>
+        <button onclick="showBooking()">Book Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Reward Points</h3>
+        <p>250 Points</p>
+    </div>
+</div>
+
+<!-- Booking -->
+<div class="container hidden" id="booking">
+    <h1>Book Pickup</h1>
+
+    <select id="category">
+        <option>Paper</option>
+        <option>Plastic</option>
+        <option>Metal</option>
+    </select>
+
+    <input type="date" id="date">
+    <button onclick="confirmBooking()">Confirm Booking</button>
+</div>
+
+<!-- Tracking -->
+<div class="container hidden" id="tracking">
+    <h1>Pickup Status</h1>
+    <p> Booked</p>
+    <p> On the Way</p>
+</div>
+
+<!-- Payment -->
+<div class="container hidden" id="payment">
+    <h1>Payment</h1>
+    <p>Total: ₹315</p>
+    <button onclick="completePayment()">Complete Payment</button>
+</div>
+
+<script src="kamal.js"></script>
+</body>
+</html>

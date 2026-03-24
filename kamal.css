@@ -1,0 +1,44 @@
+body {
+    font-family: Arial;
+    background: #0b1a2b;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: #112b44;
+    padding: 15px;
+}
+
+.container {
+    margin-top: 40px;
+}
+
+.hidden {
+    display: none;
+}
+
+input, select {
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #4CAF50;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.card {
+    background: #112b44;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+.green {
+    background: #4CAF50;
+}
